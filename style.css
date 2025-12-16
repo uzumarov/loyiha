@@ -1,0 +1,676 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+@import url(https://fonts.googleapis.com/css2?family=Rubik:wght@100;200;300;400;500;600;800;900&display=swap);
+
+body {
+    font-family: 'Rubik', sans-serif;
+    background-color: #F8F8F8;
+}
+
+/* header start */
+.header {
+    margin-top: 50px;
+    margin-bottom: 103px;
+}
+
+.container {
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+.header-container {}
+
+.nav {}
+
+.nav-div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-img {}
+
+.nav-lists {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+.nav-list {
+    font-family: Rubik;
+    font-weight: 400;
+    color: #4F5665;
+}
+
+.nav-a {
+    font-weight: 700;
+    text-decoration: none;
+    color: #0B132A;
+    font-family: Rubik;
+}
+
+.nav-btn {
+    border-radius: 50px;
+    width: 150px;
+    height: 45px;
+    font-weight: 500px;
+    border: 1px solid #F53855;
+    color: #F53855;
+    background: transparent;
+    font-family: Rubik;
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    font-family: Rubik;
+}
+
+.header-lr {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 101px;
+}
+
+.header-left {}
+
+.header-title {
+    font-family: Rubik;
+    font-weight: 500;
+    font-size: 50px;
+    line-height: 70px;
+    width: 555px;
+    height: 140px;
+    margin-bottom: 20px;
+}
+
+.header-span {
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 70px;
+    font-family: Rubik;
+}
+
+.header-text {
+    font-family: Rubik;
+    font-weight: 400;
+    line-height: 30px;
+    width: 500px;
+    height: 60px;
+    color: #4F5665;
+    margin-bottom: 50px;
+}
+
+.header-btn {
+    font-family: Rubik;
+    font-weight: 700;
+    line-height: 25px;
+    width: 250px;
+    height: 60px;
+    border-radius: 10px;
+    color: #FFFFFF;
+    background-color: #F53838;
+    border: none;
+    cursor: pointer;
+}
+
+.header-right {}
+
+.header-img {
+    width: 611px;
+}
+
+/* header end */
+
+/* main start */
+.main {}
+
+/* card start */
+.card {}
+
+.container {}
+
+.card-container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.card-div {}
+
+.logo-img {}
+
+.card-title {}
+
+.card-text {}
+
+/* card end */
+
+/* info start */
+.info {
+    margin-top: 95px;
+    margin-bottom: 211px;
+}
+
+.container {}
+
+.info-container {}
+
+.info-lr {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 100px;
+}
+
+.info-left {}
+
+.info-img {
+    width: 508px;
+}
+
+.info-right {}
+
+.info-title {
+    font-weight: 500;
+    font-size: 35px;
+    line-height: 50px;
+    color: #0B132A;
+    font-family: Rubik;
+    width: 360px;
+    height: 90px;
+    margin-bottom: 20px;
+}
+
+.info-text {
+    font-weight: 400;
+    color: #4F5665;
+    font-family: Rubik;
+    line-height: 30px;
+    width: 370px;
+    height: 60px;
+    margin-bottom: 20px;
+}
+
+.info-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.info-card-img {
+    width: 24px;
+}
+
+.info-card-text {
+    font-weight: 400;
+    font-size: 14px;
+    font-family: Rubik;
+    color: #4F5665;
+}
+
+/* info end */
+
+/* plan start */
+.plan {}
+
+.container {}
+
+.plan-container {}
+
+.plan-lr {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 150px;
+}
+
+.top-title {
+    font-family: Rubik;
+    text-align: center;
+    font-weight: 700;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.top-text {
+    font-family: Rubik;
+    text-align: center;
+    font-weight: 400;
+    line-height: 30px;
+}
+
+.plan-left {
+    width: 330px;
+    height: 760px;
+    border-radius: 10px;
+    border: 1px solid #DDDDDD;
+}
+
+.left-img {
+    margin-top: 79px;
+    margin-bottom: 30px;
+}
+
+.left-title {
+    margin-bottom: 30px;
+    font-weight: 700;
+    font-size: 18px;
+    font-family: Rubik;
+    color: #0B132A;
+}
+
+.left-card {
+    display: flex;
+    text-align: center;
+    margin-left: 60px;
+    margin-bottom: 10px;
+    gap: 20px;
+}
+
+.left-card-img {}
+
+.left-card-text {
+    font-weight: 400;
+    font-family: Rubik;
+    font-size: 14px;
+    color: #4F5665;
+
+}
+
+.left-title2 {
+    margin-top: 130px;
+    font-family: Rubik;
+    margin-bottom: 20px;
+    font-weight: 700;
+    font-size: 25px;
+    color: #0B132A;
+}
+
+
+.left-card-btn {
+    width: 178px;
+    height: 45px;
+    border-radius: 50px;
+    border: 2px solid #F53838;
+    background: transparent;
+    font-weight: 700;
+    font-family: Rubik;
+    color: #F53838;
+}
+
+.plan-center {
+    width: 330px;
+    height: 760px;
+    border-radius: 10px;
+    border: 1px solid #DDDDDD;
+}
+
+.center-img {
+    margin-top: 79px;
+    margin-bottom: 30px;
+    width: 145px;
+}
+
+.center-title {
+    margin-bottom: 30px;
+    font-weight: 700;
+    font-size: 18px;
+    font-family: Rubik;
+    color: #0B132A;
+}
+
+.center-card {
+    display: flex;
+    text-align: center;
+    margin-left: 60px;
+    margin-bottom: 10px;
+    gap: 20px;
+}
+
+.center-card-img {}
+
+.center-card-text {
+    font-weight: 400;
+    font-family: Rubik;
+    font-size: 14px;
+    color: #4F5665;
+}
+
+.center-title2 {
+    margin-top: 130px;
+    font-family: Rubik;
+    margin-bottom: 20px;
+    font-weight: 700;
+    font-size: 25px;
+    color: #0B132A;
+}
+
+.center-card-btn {
+    width: 178px;
+    height: 45px;
+    border-radius: 50px;
+    border: 2px solid #F53838;
+    background: transparent;
+    font-weight: 700;
+    font-family: Rubik;
+    color: #F53838;
+}
+
+.plan-right {
+    width: 330px;
+    height: 760px;
+    border-radius: 10px;
+    border: 1px solid #DDDDDD;
+}
+
+.right-img {
+    margin-top: 79px;
+    margin-bottom: 30px;
+}
+
+.right-title {
+    margin-bottom: 30px;
+    font-weight: 700;
+    font-size: 18px;
+    font-family: Rubik;
+    color: #0B132A;
+}
+
+.right-card {
+    display: flex;
+    text-align: center;
+    margin-left: 60px;
+    margin-bottom: 10px;
+    gap: 20px;
+}
+
+.right-card-img {}
+
+.right-card-text {
+    font-weight: 400;
+    font-family: Rubik;
+    font-size: 14px;
+    color: #4F5665;
+}
+
+.right-title2 {
+    margin-top: 130px;
+    font-family: Rubik;
+    margin-bottom: 20px;
+    font-weight: 700;
+    font-size: 25px;
+    color: #0B132A;
+}
+
+.right-card-btn {
+    width: 178px;
+    height: 45px;
+    border-radius: 50px;
+    border: 2px solid #F53838;
+    background: transparent;
+    font-weight: 700;
+    font-family: Rubik;
+    color: #F53838;
+}
+
+/* plan end */
+
+/* global start */
+.global {
+    margin-top: 150px;
+    margin-bottom: 50px;
+}
+
+.container {}
+
+.global-container {}
+
+.global-top {
+    text-align: center;
+}
+
+.global-title {
+    width: 360px;
+    margin-left: 400px;
+    font-weight: 700;
+    font-size: 35px;
+    font-family: Rubik;
+    line-height: 50px;
+    color: #0B132A;
+    margin-bottom: 20px;
+}
+
+.global-text {
+    margin-bottom: 150px;
+    margin-left: 320px;
+    font-weight: 400px;
+    font-family: Rubik;
+    width: 500px;
+    height: 60px;
+    color: #4F5665;
+}
+
+.global-img {
+    margin-bottom: 35px;
+}
+
+.global-bottom {
+    display: flex;
+    text-align: center;
+    gap: 60px;
+}
+
+.global-logos {}
+
+/* global end */
+
+/* karusel start */
+.item{
+    margin-right: 120px;
+}
+
+.karusel-top {
+    text-align: center;
+}
+.karusel-top-title {
+    font-family: Rubik;
+    font-weight: 700;
+    font-size: 35px;
+    color: #0B132A;
+    width: 400px;
+    line-height: 50px;
+    height: 100px;
+    margin-bottom: 20px;
+    margin-left: 350px;
+}
+.karusel-top-text {
+    font-weight: 400;
+    width: 450px;
+    margin-left: 325px;
+    font-family: Rubik;
+    margin-bottom: 60px;
+}
+
+.item-top {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 10px;
+}
+.item-img {
+}
+.item-top-div {
+}
+.item-title {
+    font-weight: 500;
+    font-size: 18px;
+    font-family: Rubik;
+    width: 112px;
+    color: #0B132A;
+    margin-bottom: 5px;
+}
+.item-text {
+    font-weight: 400;
+    font-size: 14px;
+    font-family: Rubik;
+    width: 101px;
+    color: #4F5665;
+    margin-bottom: 26px;
+}
+.item-icons {
+    display: flex;
+    gap: 10px;
+}
+.item-icon-text {
+}
+.fa-solid {
+}
+.fa-star {
+}
+.item-bottom {
+    width: 200px;
+    height: 100px;
+    font-weight: 400;
+    font-family: Rubik;
+    color: #0B132A;
+}
+/* karusel end */
+
+/* lastmain start */
+.last-main {
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.container {}
+
+.lastmain-container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 340px;
+    background-color: #FFFFFF;
+    width: 1140px;
+    height: 233px;
+}
+
+.lastmain-top {}
+
+.lastmain-title {
+    font-family: Rubik;
+    font-weight: 800;
+    width: 340px;
+    font-size: 35px;
+    color: #0B132A;
+    margin-bottom: 20px;
+}
+
+.lastmain-text {
+    font-family: Rubik;
+    font-weight: 400;
+    color: #4F5665;
+}
+
+.lastmain-btn {
+    background-color: #F53838;
+    width: 250px;
+    height: 60px;
+    border-radius: 10px;
+    border: none;
+    font-weight: 700;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+/* lastmain end */
+
+/* main end */
+
+/* footer start */
+.footer {
+    margin-bottom: 150px;
+}
+
+.container {}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-card {}
+
+.footer-logo {}
+
+.footer-text {
+    width: 300px;
+    font-weight: 500;
+    font-family: Rubik;
+    color: #4F5665;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.footer-sp {
+    font-weight: 600;
+    font-family: Rubik;
+    color: #4F5665;
+}
+
+.footer-icons {}
+
+.fa-brands {}
+
+.fa-facebook-f {
+    color: red;
+}
+
+.fa-twitter {
+    color: red;
+}
+
+.fa-instagram {
+    color: red;
+}
+
+.footer-wrapper {}
+
+.footer-wrapper-cards {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 126px;
+}
+
+.footer-wrapper-card {}
+
+.wrapper-card-lists {}
+
+.wrapper-span {
+    display: flex;
+    margin-bottom: 20px;
+    font-weight: 700;
+    font-size: 18px;
+    color:  #0B132A;
+    font-family: Rubik;
+}
+
+.wrapper-list {
+    list-style: none;
+    margin-bottom: 10px;
+    font-weight: 400;
+    color: #4F5665;
+    font-family: Rubik;
+}
+
+.wrapper-lists {}
+
+/* footer end */
